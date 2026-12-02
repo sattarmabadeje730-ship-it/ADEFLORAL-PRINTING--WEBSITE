@@ -42,6 +42,35 @@ body {
     align-items: center;
 }
 
+.brand-lockup {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-copy {
+    /* display: flex;
+    flex-direction: column; */
+    /* gap: 3px;
+    white-space: nowrap; */
+    color: #e6edf5;
+    font-size: 12px;
+    line-height: 1.2;
+}
+.brand-copy h2 span{
+    color: #ff4f9a;
+} 
+.brand-copy h2{
+    transform: translateY(5px);
+}
+.brand-copy p{
+    color: white;
+    font-size: 10px;
+    line-height: 1.2;
+    transform: translateY(-5px);
+}
+
 .menu-toggle {
     display: none;
     padding: 10px;
@@ -108,7 +137,7 @@ body {
     bottom: 7px;
     left: 12px;
     height: 2px;
-    background: #20baff;
+    background: #ff368f;
     content: "";
     transform: scaleX(0);
     transform-origin: left;
@@ -123,7 +152,7 @@ body {
 
 .nav__link:hover,
 .nav__link:focus-visible {
-    color: #4b46c0;
+    color: #ff368f;
 }
 
 .nav__link--contact {
