@@ -175,7 +175,13 @@ body {
 .nav__link--whatsapp:hover,
 .nav__link--whatsapp:focus-visible {
   color: white;
-  background-color: #ea2077;
+  background: linear-gradient(110deg, #20baff, #ff368f);
+  box-shadow: 0 6px 20px rgb(255 54 143 / 35%);
+}
+
+.nav__link--whatsapp:hover::after,
+.nav__link--whatsapp:focus-visible::after {
+  transform: translateX(2px);
 }
 @media (max-width: 800px) {
   .header {

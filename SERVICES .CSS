@@ -368,6 +368,19 @@ body {
         padding: 48px 0 64px;
     }
 
+    .hero-content {
+        min-width: 0;
+    }
+
+    .hero-content h1,
+    .hero-content > p:not(.eyebrow) {
+        width: 100%;
+    }
+
+    .hero-content > p:not(.eyebrow) {
+        max-width: 480px;
+    }
+
     .hero-image {
         min-height: 320px;
         margin-right: 18px;

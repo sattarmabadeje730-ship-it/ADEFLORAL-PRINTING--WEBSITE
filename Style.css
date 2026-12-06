@@ -522,9 +522,10 @@ body {
     color:#ff4f9a;
 }
 
-.link{
-     transform: translateX(800px)
-     translateY(-30px);
+.link {
+    display: flex;
+    justify-content: flex-end;
+    transform: translateY(-30px);
 }
 .service-heading-btn{
     color: #ffd333;

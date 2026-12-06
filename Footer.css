@@ -252,7 +252,14 @@ footer.site-footer .footer-socials__link:focus-visible {
 
   footer.site-footer .footer-branding {
     grid-column: 1 / -1;
+    align-items: center;
     padding: 0;
+  }
+
+  footer.site-footer .footer-tagline {
+    width: 100%;
+    margin: 0;
+    text-align: center;
   }
 
   footer.site-footer .footer-nav,

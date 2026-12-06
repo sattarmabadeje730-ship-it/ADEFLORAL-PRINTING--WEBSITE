@@ -234,6 +234,7 @@ body {
   .nav__list {
     flex-wrap: wrap;
     gap: 2px;
+    transform: none;
   }
 }
 
@@ -943,12 +944,22 @@ body {
     padding: 20px 12px;
   }
 
+  .proceed-content {
+    width: 100%;
+    min-width: 0;
+  }
+
   .Proceed::before {
     background: rgb(28 22 29 / 72%);
   }
 
   .proceed-content h2 {
+    width: 100%;
     font-size: 26px;
+  }
+
+  .proceed-content h3 {
+    max-width: 100%;
   }
 }
 
