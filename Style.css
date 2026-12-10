@@ -406,6 +406,8 @@ body {
     }
 
     .hero h1 {
+        position: relative;
+        left: 8px;
         width: 100%;
         font-size: 40px;
     }
