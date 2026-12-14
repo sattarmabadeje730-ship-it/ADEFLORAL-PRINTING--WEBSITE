@@ -433,7 +433,7 @@ body {
 
 .service-tile {
     overflow: hidden;
-    border: 1px solid #000000;
+    border: 1px solid #ffffff;
     border-radius: 12px;
     background: #000000;
     box-shadow: 0 12px 30px rgb(35 27 21 / 7%);
