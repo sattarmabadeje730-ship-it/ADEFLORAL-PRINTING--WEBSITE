@@ -23,7 +23,9 @@ body {
 }
 
 .header {
-    position: relative;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -275,7 +277,7 @@ body {
     padding: 70px 8%;
     background-color: #050505;
     background-image:
-    linear-gradient(90deg, #050505 0%, rgb(5 5 5 / 94%) 42%, rgb(5 5 5 / 48%) 100%),
+     linear-gradient(90deg, #050505 0%, rgb(5 5 5 / 94%) 42%, rgb(5 5 5 / 48%) 100%), 
      url(IMG/Hero.jpg);
     background-position: center, right center;
     background-size: cover;
