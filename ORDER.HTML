@@ -1,27 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="ORDER.CSS">
-    <link rel="stylesheet" href="Footer.css">
-</head>
-<body>
-  <div class="announcement-bar">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="ORDER.CSS" />
+    <link rel="stylesheet" href="Footer.css" />
+  </head>
+  <body>
+    <div class="announcement-bar">
       <span aria-hidden="true">✦</span>
       PRINTED WITH CARE. MADE TO MAKE AN IMPRESSION.
     </div>
 
-     <header class="header">
+    <header class="header">
       <div class="brand-lockup">
         <a class="brand" href="#">
-          <img src="IMG/LOGO.png" alt="Adefloral-Print" class="logo">
+          <img src="IMG/LOGO.png" alt="Adefloral-Print" class="logo" />
         </a>
         <h3>ADEFLORAL<span>-PRINT</span></h3>
       </div>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
         <span></span>
         <span></span>
         <span></span>
@@ -33,198 +41,263 @@
           <li><a href="SERVICES.HTML" class="nav__link">SERVICES</a></li>
           <li><a href="ABOUT.HTML" class="nav__link">ABOUT US</a></li>
           <li><a href="PORTFOLIO.HTML" class="nav__link">PORTFOLIO</a></li>
-         <li><a href="#" class="nav__link">MY ORDER</a></li>
+          <li><a href="#" class="nav__link">MY ORDER</a></li>
         </ul>
 
         <ul class="nav__list nav__list--right">
           <li>
-            <a href="index.html#contact" class="nav__link nav__link--whatsapp" target="_blank" rel="noopener noreferrer">Let's Talk</a>
+            <a
+              href="index.html#contact"
+              class="nav__link nav__link--whatsapp"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Let's Talk</a
+            >
           </li>
         </ul>
-
       </nav>
     </header>
 
     <main class="container">
-      <section class="order-flow" aria-label="Order lookup and tracking preview">
-      <div class="order-hero">
-        <img src="NEW-IMAGE/ORDER HERO.png" alt="A production printer surrounded by colorful printed materials" class="ORDER-image"/>
+      <section
+        class="order-flow"
+        aria-label="Order lookup and tracking preview"
+      >
+        <div class="order-hero">
+          <img
+            src="NEW-IMAGE/ORDER HERO.png"
+            alt="A production printer surrounded by colorful printed materials"
+            class="ORDER-image"
+          />
 
-        <div class="ORDER">
-        <div class="ORDER-content">
+          <div class="ORDER">
+            <div class="ORDER-content">
+              <p>YOUR PROJECT, AT A GLANCE</p>
+              <h1>Your next great print is <span>On its way.</span></h1>
 
-          <p>YOUR PROJECT, AT A GLANCE</p>
-          <h1>
-            Your next great print is <span>On its way.</span>
-          </h1>
+              <h2>
+                Check in on your order, from approved artwork to the moment it's
+                ready to collect.
+              </h2>
 
-          <h2>
-           Check in on your order, from approved artwork
-           to the moment it's ready to collect.
-          </h2>
+              <h3>
+                <span class="order-help-icon" aria-hidden="true">✓</span>
+                A real person is here if you need a hand.
+              </h3>
+            </div>
 
-          <h3>
-            <span class="order-help-icon" aria-hidden="true">✓</span>
-            A real person is here if you need a hand.
-          </h3>
-
-       </div>  
-  
-          
             <form action="https://formspree.io/f/xzeevzrw" method="POST">
+              <p>ORDER LOOKUP</p>
+              <h2>Find your order</h2>
 
-            <P> ORDER LOOKUP </P>
-            <h2>Find your order</h2>
+              <label for="order-number">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Order number
+              </label>
+              <input
+                type="text"
+                id="order-number"
+                name="order-number"
+                placeholder="e.g ADF-2048"
+                required
+              />
 
-            <label for="order-number">
-             <i class="fa-solid fa-cart-shopping"></i>
-              Order number
-            </label>
-   <input type="text" id="order-number" name="order-number" placeholder="e.g ADF-2048" required>
+              <label for="email">
+                <i class="fa-slab-duo fa-regular fa-envelope"></i>
+                Email address
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="The email used when ordering"
+                required
+              />
 
-            <label for="email">
-                     <i class="fa-slab-duo fa-regular fa-envelope"></i>
-              Email address
-            </label>
-            <input type="email" id="email" name="email" placeholder="The email used when ordering" required>
+              <button type="submit">Check order status</button>
 
-                <button type="submit">Check order status</button>
-
-                <h3>
-                  <span class="order-note-icon" aria-hidden="true">i</span>
-                  This is a visual design preview. Order lookup will need to
-                  be connected to a tracking system.
-                </h3>
-        </form>
+              <h3>
+                <span class="order-note-icon" aria-hidden="true">i</span>
+                This is a visual design preview. Order lookup will need to be
+                connected to a tracking system.
+              </h3>
+            </form>
+          </div>
         </div>
-      </div>
 
-      <div class="preview">
-        <div class="preview-content">
+        <div class="preview">
+          <div class="preview-content">
+            <div class="content">
+              <p>ADF-2048</p>
+              <h2>Business cards</h2>
+              <h3><span>500 cards.Matte finish.Double-sided</span></h3>
+              <h4>in production</h4>
 
-          <div class="content">
-          <p>ADF-2048</p>
-          <h2>Business cards</h2>
-          <h3><span>500 cards.Matte finish.Double-sided</span></h3>
-          <h4>in production</h4>
+              <span class="Preview-content-divider"></span>
 
-          <span class="Preview-content-divider"></span>
+              <div class="order-progress-timeline" aria-label="Order progress">
+                <div class="order-progress-step order-progress-step--complete">
+                  <span class="order-progress-marker" aria-hidden="true"></span>
+                  <span class="order-progress-title">Artwork approved</span>
+                  <span class="order-progress-description"
+                    >We've got your artwork!</span
+                  >
+                </div>
+                <div class="order-progress-step order-progress-step--current">
+                  <span class="order-progress-marker" aria-hidden="true"
+                    >02</span
+                  >
+                  <span class="order-progress-title">Printing in progress</span>
+                  <span class="order-progress-description"
+                    >Your order is on press</span
+                  >
+                </div>
+                <div class="order-progress-step">
+                  <span class="order-progress-marker" aria-hidden="true"
+                    >03</span
+                  >
+                  <span class="order-progress-title">Ready for collection</span>
+                  <span class="order-progress-description"
+                    >We'll let you know</span
+                  >
+                </div>
+              </div>
 
-          <div class="order-progress-timeline" aria-label="Order progress">
-            <div class="order-progress-step order-progress-step--complete">
-              <span class="order-progress-marker" aria-hidden="true"></span>
-              <span class="order-progress-title">Artwork approved</span>
-              <span class="order-progress-description">We've got your artwork!</span>
-            </div>
-            <div class="order-progress-step order-progress-step--current">
-              <span class="order-progress-marker" aria-hidden="true">02</span>
-              <span class="order-progress-title">Printing in progress</span>
-              <span class="order-progress-description">Your order is on press</span>
-            </div>
-            <div class="order-progress-step">
-              <span class="order-progress-marker" aria-hidden="true">03</span>
-              <span class="order-progress-title">Ready for collection</span>
-              <span class="order-progress-description">We'll let you know</span>
+              <div class="Preview-footer">
+                <h2>Looking good so far.</h2>
+
+                <p>Estimated collection: Friday, 24 May</p>
+
+                <a
+                  href="https://wa.me/2347068648622"
+                  class="Preview-footer-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Need help? Talk to us</a
+                >
+              </div>
             </div>
           </div>
-          
-         <div class="Preview-footer">
-    <h2>Looking good so far.</h2>
-
-    <p>Estimated collection: Friday, 24 May</p>
-
-    <a href="https://wa.me/2347068648622" class="Preview-footer-link" target="_blank" rel="noopener noreferrer"> Need help? Talk to us</a>
-</div>
-
-             </div>
-
-  </div>
-
-      </div>
+        </div>
       </section>
 
-   <section class="Help">
+      <section class="Help">
+        <div class="Help-content">
+          <div class="Help-summary">
+            <i class="fa-solid fa-headset Help-icon"></i>
+            <div class="Help-copy">
+              <h3>WE'RE HAPPY TO HELP</h3>
+              <h2>Questions about your order?</h2>
+              <p>Our team is here to help. Reach out to us anytime.</p>
+            </div>
 
-    <div class="Help-content">
-      <div class="Help-summary">
+            <span class="Help-divider"></span>
+          </div>
 
-        <i class="fa-solid fa-headset Help-icon"></i>
-        <div class="Help-copy">
-          <h3>WE'RE HAPPY TO HELP</h3>
-          <h2>Questions about your order?</h2>
-          <p>Our team is here to help. Reach out to us anytime.</p>
+          <div class="Help-actions">
+            <a
+              class="help-button"
+              href="https://wa.me/2347068648622"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Get in touch <span aria-hidden="true">↗</span></a
+            >
+            <img
+              class="help-image"
+              src="generated/help-swatch-closer.png"
+              alt="Color swatch print samples"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-branding">
+          <a class="footer-brand" href="index.html">
+            <img src="adefloral-symbol-only.png" alt="" class="footer-logo" />
+            <span class="footer-brand-copy">ADEFLORAL<span>-PRINT</span></span>
+          </a>
+          <p class="footer-tagline">PRINTING &amp; GRAPHIC DESIGN</p>
         </div>
 
-        <span class="Help-divider"></span>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h3>Quick Links</h3>
+          <ul class="footer-nav__list">
+            <li><a href="index.html" class="nav__link">HOME</a></li>
+            <li><a href="PORTFOLIO.HTML" class="nav__link">PORTFOLIO</a></li>
+            <li><a href="SERVICES.HTML" class="nav__link">SERVICES</a></li>
+            <li><a href="ABOUT.HTML" class="nav__link">ABOUT US</a></li>
+            <li><a href="ORDER.HTML" class="nav__link">MY ORDER</a></li>
+          </ul>
+        </nav>
 
+        <div class="footer-services">
+          <h3>Our Services</h3>
+          <ul class="footer-services__list">
+            <li>Printing</li>
+            <li>Design</li>
+            <li>Branding</li>
+            <li>Packaging</li>
+            <li>More...</li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact info</h3>
+          <p>Phone: <a href="tel:+2349055245226">+234 905 5245 226</a></p>
+          <p>
+            Email:
+            <a href="mailto:info@adefloralprint.com">info@adefloralprint.com</a>
+          </p>
+          <p>
+            Address:
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=6%20Balogun%20Street%2C%20Lagos%2C%20Nigeria"
+              target="_blank"
+              rel="noopener noreferrer"
+              >6 Balogun Street, Lagos, Nigeria</a
+            >
+          </p>
+        </div>
+
+        <div class="footer-socials">
+          <h3>Follow Us</h3>
+          <a
+            class="footer-socials__link footer-socials__link--facebook"
+            href="https://www.facebook.com/Adefloral%20Adeprint"
+            aria-label="Facebook"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i
+          ></a>
+          <a
+            class="footer-socials__link footer-socials__link--instagram"
+            href="https://www.instagram.com/onifadekafayatmotunrayo/"
+            aria-label="Instagram"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><i class="fa-brands fa-instagram" aria-hidden="true"></i
+          ></a>
+          <a
+            class="footer-socials__link footer-socials__link--whatsapp"
+            href="https://wa.me/2347068648622"
+            aria-label="WhatsApp"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><i class="fa-brands fa-whatsapp" aria-hidden="true"></i
+          ></a>
+        </div>
       </div>
 
-
-      <div class="Help-actions">
-        <a class="help-button" href="https://wa.me/2347068648622" target="_blank" rel="noopener noreferrer">Get in touch <span aria-hidden="true">↗</span></a>
-        <img class="help-image" src="generated/help-swatch-closer.png" alt="Color swatch print samples" />
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          &copy; 2026 Adefloral-Print. Website design preview
+        </p>
+        <h3>Quality Printing. Lasting impressions.</h3>
       </div>
-
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="footer-main">
-    <div class="footer-branding">
-      <a class="footer-brand" href="index.html">
-        <img src="adefloral-symbol-only.png" alt="" class="footer-logo" />
-        <span class="footer-brand-copy">ADEFLORAL<span>-PRINT</span></span>
-      </a>
-      <p class="footer-tagline">PRINTING &amp; GRAPHIC DESIGN</p>
-    </div>
-
-    <nav class="footer-nav" aria-label="Footer navigation">
-      <h3>Quick Links</h3>
-      <ul class="footer-nav__list">
-        <li><a href="index.html" class="nav__link">HOME</a></li>
-        <li><a href="PORTFOLIO.HTML" class="nav__link">PORTFOLIO</a></li>
-        <li><a href="SERVICES.HTML" class="nav__link">SERVICES</a></li>
-        <li><a href="ABOUT.HTML" class="nav__link">ABOUT US</a></li>
-        <li><a href="ORDER.HTML" class="nav__link">MY ORDER</a></li>
-      </ul>
-    </nav>
-
-    <div class="footer-services">
-      <h3>Our Services</h3>
-      <ul class="footer-services__list">
-        <li>Printing</li>
-        <li>Design</li>
-        <li>Branding</li>
-        <li>Packaging</li>
-        <li>More...</li>
-      </ul>
-    </div>
-
-    <div class="footer-contact">
-      <h3>Contact info</h3>
-      <p>Phone: <a href="tel:+2349055245226">+234 905 5245 226</a></p>
-      <p>Email: <a href="mailto:info@adefloralprint.com">info@adefloralprint.com</a></p>
-      <p>
-        Address:
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=6%20Balogun%20Street%2C%20Lagos%2C%20Nigeria" target="_blank" rel="noopener noreferrer">6 Balogun Street, Lagos, Nigeria</a>
-      </p>
-    </div>
-
-    <div class="footer-socials">
-      <h3>Follow Us</h3>
-      <a class="footer-socials__link footer-socials__link--facebook" href="https://www.facebook.com/Adefloral%20Adeprint" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
-      <a class="footer-socials__link footer-socials__link--instagram" href="https://www.instagram.com/onifadekafayatmotunrayo/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
-      <a class="footer-socials__link footer-socials__link--whatsapp" href="https://wa.me/2347068648622" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-    </div>
-  </div>
-
-  <div class="footer-bottom">
-    <p class="footer-copyright">&copy; 2026 Adefloral-Print. Website design preview</p>
-    <h3>Quality Printing. Lasting impressions.</h3>
-  </div>
-</footer>
-
-</body>
+    </footer>
+  </body>
 </html>
